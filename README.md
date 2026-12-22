@@ -1,1 +1,1 @@
-https://findpurpose.com
+https://findpurpose.space
